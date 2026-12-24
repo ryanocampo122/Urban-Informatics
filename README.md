@@ -271,7 +271,9 @@ The pipeline identifies five analytically distinct eras in the 2009–2025 Reddi
 
 ## Citation
 
-> Jayasooriya, V., & Ocampo, R. (2026). *Climate Variability, Urban Crime, and Public Perceptions of Safety: A Social Media Sentiment Analysis of Canadian Prairie Cities*. Computers, Environment and Urban Systems.
+> Jayasooriya, V., & Ocampo, R. (2026). *Urban Informatics: An Open-Source Computational Pipeline for Longitudinal Urban Safety Monitoring Integrating Climate Data, Police Records, and Social Media Sentiment* [Unpublished manuscript]. School of Environment and Sustainability, University of Saskatchewan.
+
+This manuscript has not been peer-reviewed or published.
 
 ---
 
